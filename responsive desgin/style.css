@@ -1,0 +1,58 @@
+/* Default style (Desktop)*/
+.container{
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    font-size: 40px;
+}
+
+.tablet{
+    display: none;
+}
+.Mobile{
+    display: none;
+}
+/*tablet*/
+
+@media (max-width:768px){
+    .container{
+    background: lightgreen;
+}
+h1{
+    font-size: 30px;
+}
+.desktop{
+    display: none;
+}
+.tablet{
+    display: block;
+}
+.Mobile{
+    display: none;
+}
+}
+
+/*mobile*/
+
+@media (max-width:480px){
+    .container{
+    background: lightcoral;
+}
+h1{
+    font-size: 24px;
+}
+
+
+.desktop{
+    display: none;
+}
+.tablet{
+    display: none;
+}
+.Mobile{
+    display: block;
+}
+}
+
